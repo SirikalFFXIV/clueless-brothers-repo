@@ -3,7 +3,7 @@
     "Author": "Sirikal",
     "Name": "Clueless Brothers",
     "InternalName": "CluelessBrothers",
-    "AssemblyVersion": "1.0.2.0",
+    "AssemblyVersion": "1.0.3.0",
     "Description": "Static coordination plugin for group sessions.",
     "Punchline": "Static coordination tools.",
     "ApplicableVersion": "any",
@@ -11,15 +11,15 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "RepoUrl": "https://github.com/SirikalFFXIV/clueless-brothers-repo",
-    "DownloadLinkInstall": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.2/CluelessBrothers-1.0.2.zip",
-    "DownloadLinkUpdate": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.2/CluelessBrothers-1.0.2.zip",
-    "DownloadLinkTesting": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.2/CluelessBrothers-1.0.2.zip",
+    "DownloadLinkInstall": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.3/CluelessBrothers-1.0.3.zip",
+    "DownloadLinkUpdate": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.3/CluelessBrothers-1.0.3.zip",
+    "DownloadLinkTesting": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/v1.0.3/CluelessBrothers-1.0.3.zip",
     "IconUrl": "https://raw.githubusercontent.com/SirikalFFXIV/clueless-brothers-repo/main/images/icon.png",
     "Tags": [
       "static",
       "party",
       "utility"
     ],
-    "Changelog": "Morer, Beterer, Awesomerer."
+    "Changelog": "UPDATE TIME EVERYBODY."
   }
 ]
