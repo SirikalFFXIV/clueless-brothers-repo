@@ -21,5 +21,27 @@
       "utility"
     ],
     "Changelog": "UPDATE TIME EVERYBODY."
+  },
+  {
+    "Author": "Sirikal",
+    "Name": "Aether Stunt Club",
+    "InternalName": "AetherStuntClub",
+    "AssemblyVersion": "2.0.2.0",
+    "Description": "Land airborne spins and weave midair actions for bonus points. Chain spins in place and compare your party in free ride or a 60-second heat. Open with /stuntclub.",
+    "Punchline": "Turn downtime into a party-wide stunt jam.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "minigame",
+      "party",
+      "movement"
+    ],
+    "AcceptsFeedback": false,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "RepoUrl": "https://github.com/SirikalFFXIV/clueless-brothers-repo",
+    "DownloadLinkInstall": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/aether-stunt-club-v2.0.2/AetherStuntClub-2.0.2.zip",
+    "DownloadLinkUpdate": "https://github.com/SirikalFFXIV/clueless-brothers-repo/releases/download/aether-stunt-club-v2.0.2/AetherStuntClub-2.0.2.zip",
+    "Changelog": "Airborne spins, midair action bonuses, party heats, and a character-anchored HUD."
   }
 ]
